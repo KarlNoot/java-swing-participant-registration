@@ -17,10 +17,7 @@ import javax.swing.DefaultComboBoxModel;
 import javax.swing.JOptionPane;
 import javax.swing.SwingWorker;
 import javax.swing.table.DefaultTableModel;
-/**
- *
- * @author Luisc
- */
+
 public class SistemaSoporteTecnico extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(SistemaSoporteTecnico.class.getName());
@@ -120,6 +117,8 @@ public class SistemaSoporteTecnico extends javax.swing.JFrame {
         jLabel4.setText("Nombre del solicitante:");
         jLabel4.setToolTipText("");
 
+        txtNombre.addActionListener(this::txtNombreActionPerformed);
+
         jLabel5.setBackground(new java.awt.Color(0, 0, 0));
         jLabel5.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         jLabel5.setForeground(new java.awt.Color(255, 255, 255));
@@ -133,6 +132,7 @@ public class SistemaSoporteTecnico extends javax.swing.JFrame {
         jLabel6.setToolTipText("");
 
         cmbCategoria.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
+        cmbCategoria.addActionListener(this::cmbCategoriaActionPerformed);
 
         jLabel7.setBackground(new java.awt.Color(0, 0, 0));
         jLabel7.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
@@ -592,6 +592,14 @@ public class SistemaSoporteTecnico extends javax.swing.JFrame {
     private void cmbOrdenarPorActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbOrdenarPorActionPerformed
     aplicarFiltrosYOrdenamiento();
     }//GEN-LAST:event_cmbOrdenarPorActionPerformed
+
+    private void txtNombreActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtNombreActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtNombreActionPerformed
+
+    private void cmbCategoriaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbCategoriaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_cmbCategoriaActionPerformed
 
     /**
      * @param args the command line arguments
